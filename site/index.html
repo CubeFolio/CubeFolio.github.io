@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CubeFolio 选手档案目录</title>
+    <meta name="description" content="CubeFolio 魔方选手个人成绩单管理员导航封面，按姓名拼音首字母排序，点击姓名直达选手主页。" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="topbar-inner">
+          <div class="brand-lockup">
+            <div class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="2.5" y="2.5" width="8.5" height="8.5" rx="2" fill="#ffffff" />
+                <rect x="13" y="2.5" width="8.5" height="8.5" rx="2" fill="#e8ff5a" />
+                <rect x="2.5" y="13" width="8.5" height="8.5" rx="2" fill="#e8ff5a" />
+                <rect x="13" y="13" width="8.5" height="8.5" rx="2" fill="#ffffff" />
+              </svg>
+            </div>
+            <div class="brand-text">
+              <h1 class="page-title">CubeFolio 选手档案目录</h1>
+              <p class="page-sub">按姓名拼音首字母排序，点击姓名直接进入对应选手主页</p>
+            </div>
+          </div>
+
+          <div class="summary-strip" aria-label="档案汇总">
+            <div class="stat-item">
+              <span class="stat-value">13</span>
+              <span class="stat-label">位选手</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">1250</span>
+              <span class="stat-label">条成绩轮次</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">81</span>
+              <span class="stat-label">枚官方奖牌</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <nav class="toolbar" aria-label="筛选与首字母索引">
+        <div class="toolbar-inner">
+          <div class="search-row">
+            <div class="search-field">
+              <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.8" />
+                <path d="M13.5 13.5L17.2 17.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+              <label for="roster-search" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">搜索选手</label>
+              <input
+                id="roster-search"
+                class="search-input"
+                type="search"
+                autocomplete="off"
+                placeholder="搜索姓名、网址后缀、WCA 编号或城市"
+              />
+              <button type="button" id="search-clear" class="clear-btn" aria-label="清空搜索" hidden>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </button>
+            </div>
+            <span id="result-counter" class="result-counter" aria-live="polite">共 13 人</span>
+          </div>
+
+          <div class="alpha-bar" role="group" aria-label="按姓名首字母筛选">
+          <button type="button" class="alpha-btn" data-letter="ALL" aria-pressed="true">全部</button>
+          <button type="button" class="alpha-btn" data-letter="C" aria-pressed="false">C</button>
+          <button type="button" class="alpha-btn" data-letter="G" aria-pressed="false">G</button>
+          <button type="button" class="alpha-btn" data-letter="H" aria-pressed="false">H</button>
+          <button type="button" class="alpha-btn" data-letter="J" aria-pressed="false">J</button>
+          <button type="button" class="alpha-btn" data-letter="L" aria-pressed="false">L</button>
+          <button type="button" class="alpha-btn" data-letter="W" aria-pressed="false">W</button>
+          <button type="button" class="alpha-btn" data-letter="X" aria-pressed="false">X</button>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-wrap">
+        <div class="ledger-head" aria-hidden="true">
+          <span>选手姓名</span>
+          <span>三阶个人最佳</span>
+          <span>场次与奖牌</span>
+          <span>已同步平台</span>
+          <span class="ledger-head-actions">快捷操作</span>
+        </div>
+
+      <section class="letter-group" id="group-C" data-letter="C" aria-labelledby="heading-C">
+        <header class="group-header">
+          <h2 class="group-letter" id="heading-C">C</h2>
+          <span class="group-count">2 人</span>
+        </header>
+        <ul class="roster-list">
+          <li class="roster-row" data-search="陈茂可 chenmk chenmk 2025chem07 33597 13341 南昌 线上赛">
+            <div class="cell-identity">
+              <a class="athlete-link" href="https://cubefolio.github.io/ChenMK/">
+                <span>陈茂可</span>
+                <span class="athlete-slug">ChenMK</span>
+              </a>
+              <div class="athlete-sub"><code>2025CHEM07</code><span>常赛地 南昌</span></div>
+            </div>
+            <div class="cell-metric cell-pb">
+              <span class="metric-main">三阶 8.81s</span>
+              <span class="metric-sub">平均 10.15s</span>
+            </div>
+            <div class="cell-metric cell-counts">
+              <span class="metric-main">10 场 / 26 轮</span>
+              <span class="metric-sub">最近参赛 2026-11-29</span>
+            </div>
+            <div class="cell-platforms">
+              <div class="platform-list"><span class="platform-tag">WCA</span><span class="platform-tag">CCS</span><span class="platform-tag">CCA</span><span class="platform-tag">One</span></div>
+            </div>
+            <div class="cell-actions">
+              <a class="action-link" href="https://cubefolio.github.io/ChenMK/#/records">成绩页</a>
+              <button type="button" class="action-copy" data-url="https://cubefolio.github.io/ChenMK/" data-label="复制链接">复制链接</button>
+            </div>
+          </li>
+          <li class="roster-row" data-search="陈奕锦 chenyj chenyj 2025chey24 12996 22029 线上赛 南昌 重庆 景德镇 丽水 南平 苏州">
+            <div class="cell-identity">
+              <a class="athlete-link" href="https://cubefolio.github.io/ChenYJ/">
+                <span>陈奕锦</span>
+                <span class="athlete-slug">ChenYJ</span>
+              </a>
+              <div class="athlete-sub"><code>2025CHEY24</code><span>常赛地 南昌</span></div>
+            </div>
+            <div class="cell-metric cell-pb">
+              <span class="metric-main">三阶 8.17s</span>
+              <span class="metric-sub">平均 9.21s</span>
+            </div>
+            <div class="cell-metric cell-counts">
+              <span class="metric-main">21 场 / 73 轮</span>
+              <span class="medal-badge">奖牌 12 枚</span>
+            </div>
+            <div class="cell-platforms">
+              <div class="platform-list"><span class="platform-tag">WCA</span><span class="platform-tag">CCS</span><span class="platform-tag">CCA</span><span class="platform-tag">One</span></div>
+            </div>
+            <div class="cell-actions">
+              <a class="action-link" href="https://cubefolio.github.io/ChenYJ/#/records">成绩页</a>
+              <button type="button" class="action-copy" data-url="https://cubefolio.github.io/ChenYJ/" data-label="复制链接">复制链接</button>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="letter-group" id="group-G" data-letter="G" aria-labelledby="heading-G">
+        <header class="group-header">
+          <h2 class="group-letter" id="heading-G">G</h2>
+          <span class="group-count">2 人</span>
+        </header>
+        <ul class="roster-list">
+          <li class="roster-row" data-search="古韵博 guyb guyb 2023guyu03 32302 7916 南昌 武汉 长沙">
+            <div class="cell-identity">
+              <a class="athlete-link" href="https://cubefolio.github.io/GuYB/">
+                <span>古韵博</span>
+                <span class="athlete-slug">GuYB</span>
+              </a>
+              <div class="athlete-sub"><code>2023GUYU03</code><span>常赛地 南昌</span></div>
+            </div>
+            <div class="cell-metric cell-pb">
+              <span class="metric-main">三阶 5.85s</span>
+              <span class="metric-sub">平均 8.27s</span>
+            </div>
+            <div class="cell-metric cell-counts">
+              <span class="metric-main">14 场 / 67 轮</span>
+              <span class="medal-badge">奖牌 3 枚</span>
+            </div>
+            <div class="cell-platforms">
+              <div class="platform-list"><span class="platform-tag">WCA</span><span class="platform-tag">CCS</span><span class="platform-tag">CCA</span><span class="platform-tag">One</span></div>
+            </div>
+            <div class="cell-actions">
+              <a class="action-link" href="https://cubefolio.github.io/GuYB/#/records">成绩页</a>
+              <button type="button" class="action-copy" data-url="https://cubefolio.github.io/GuYB/" data-label="复制链接">复制链接</button>
+            </div>
+          </li>
+          <li class="roster-row" data-search="桂子航 guizh zihang gui 2025guiz01 10644 13065 南昌 重庆 广州 合肥 景德镇 无锡">
+            <div class="cell-identity">
+              <a class="athlete-link" href="https://cubefolio.github.io/GuiZH/">
+                <span>桂子航</span>
+                <span class="athlete-slug">GuiZH</span>
+              </a>
+              <div class="athlete-sub"><code>2025GUIZ01</code><span>常赛地 南昌</span></div>
+            </div>
+            <div class="cell-metric cell-pb">
+              <span class="metric-main">三阶 8.26s</span>
+              <span class="metric-sub">平均 9.06s</span>
+            </div>
+            <div class="cell-metric cell-counts">
+              <span class="metric-main">12 场 / 56 轮</span>
+              <span class="medal-badge">奖牌 2 枚</span>
+            </div>
+            <div class="cell-platforms">
+              <div class="platform-list"><span class="platform-tag">WCA</span><span class="platform-tag">CCS</span><span class="platform-tag">CCA</span><span class="platform-tag">One</span></div>
+            </div>
+            <div class="cell-actions">
+              <a class="action-link" href="https://cubefolio.github.io/GuiZH/#/records">成绩页</a>
+              <button type="button" class="action-copy" data-url="https://cubefolio.github.io/GuiZH/" data-label="复制链接">复制链接</button>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="letter-group" id="group-H" data-letter="H" aria-labelledby="heading-H">
+        <header class="group-header">
+          <h2 class="group-letter" id="heading-H">H</h2>
+          <span class="group-count">1 人</span>
+        </header>
+        <ul class="roster-list">
+          <li class="roster-row" data-search="胡宏泽 huhz huhz 2021huho01 20107 7889 线上赛 南昌 北京 赣州 芜湖 武汉 长沙">
+            <div class="cell-identity">
+              <a class="athlete-link" href="https://cubefolio.github.io/HuHZ/">
+                <span>胡宏泽</span>
+                <span class="athlete-slug">HuHZ</span>
+              </a>
+              <div class="athlete-sub"><code>2021HUHO01</code><span>常赛地 南昌</span></div>
+            </div>
+            <div class="cell-metric cell-pb">
+              <span class="metric-main">三阶 6.36s</span>
+              <span class="metric-sub">平均 7.43s</span>
+            </div>
+            <div class="cell-metric cell-counts">
+              <span class="metric-main">51 场 / 146 轮</span>
+              <span class="medal-badge">奖牌 11 枚</span>
+            </div>
+            <div class="cell-platforms">
+              <div class="platform-list"><span class="platform-tag">WCA</span><span class="platform-tag">CCS</span><span class="platform-tag">CCA</span><span class="platform-tag">One</span></div>
+            </div>
+            <div class="cell-actions">
+              <a class="action-link" href="https://cubefolio.github.io/HuHZ/#/records">成绩页</a>
+              <button type="button" class="action-copy" data-url="https://cubefolio.github.io/HuHZ/" data-label="复制链接">复制链接</button>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="letter-group" id="group-J" data-letter="J" aria-labelledby="heading-J">
+        <header class="group-header">
+          <h2 class="group-letter" id="heading-J">J</h2>
+          <span class="group-count">1 人</span>
+        </header>
+        <ul class="roster-list">
+          <li class="roster-row" data-search="姜一辰 jiangy jiangy 2019jian57 17101 8078 南昌 线上赛 广州 北京 合肥 武汉 杭州 西安 韩国·仁川 惠州 深圳 无锡 新加坡 长沙">
+            <div class="cell-identity">
+              <a class="athlete-link" href="https://cubefolio.github.io/JiangY/">
+                <span>姜一辰</span>
+                <span class="athlete-slug">JiangY</span>
+              </a>
+              <div class="athlete-sub"><code>2019JIAN57</code><span>常赛地 南昌</span></div>
+            </div>
+            <div class="cell-metric cell-pb">
+              <span class="metric-main">三阶 4.59s</span>
+              <span class="metric-sub">平均 6.31s</span>
+            </div>
+            <div class="cell-metric cell-counts">
+              <span class="metric-main">42 场 / 256 轮</span>
+              <span class="medal-badge">奖牌 23 枚</span>
+            </div>
+            <div class="cell-platforms">
+              <div class="platform-list"><span class="platform-tag">WCA</span><span class="platform-tag">CCS</span><span class="platform-tag">CCA</span><span class="platform-tag">One</span></div>
+            </div>
+            <div class="cell-actions">
+              <a class="action-link" href="https://cubefolio.github.io/JiangY/#/records">成绩页</a>
+              <button type="button" class="action-copy" data-url="https://cubefolio.github.io/JiangY/" data-label="复制链接">复制链接</button>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="letter-group" id="group-L" data-letter="L" aria-labelledby="heading-L">
+        <header class="group-header">
+          <h2 class="group-letter" id="heading-L">L</h2>
+          <span class="group-count">4 人</span>
+        </header>
+        <ul class="roster-list">
+          <li class="roster-row" data-search="李书政 lisz lisz 2025lish06 22220 7925 线上赛 南昌 武汉">
+            <div class="cell-identity">
+              <a class="athlete-link" href="https://cubefolio.github.io/LiSZ/">
+                <span>李书政</span>
+                <span class="athlete-slug">LiSZ</span>
+              </a>
+              <div class="athlete-sub"><code>2025LISH06</code><span>常赛地 南昌</span></div>
+            </div>
+            <div class="cell-metric cell-pb">
+              <span class="metric-main">三阶 6.97s</span>
+              <span class="metric-sub">平均 8.37s</span>
+            </div>
+            <div class="cell-metric cell-counts">
+              <span class="metric-main">88 场 / 200 轮</span>
+              <span class="medal-badge">奖牌 8 枚</span>
+            </div>
+            <div class="cell-platforms">
+              <div class="platform-list"><span class="platform-tag">WCA</span><span class="platform-tag">CCS</span><span class="platform-tag">CCA</span><span class="platform-tag">One</span></div>
+            </div>
+            <div class="cell-actions">
+              <a class="action-link" href="https://cubefolio.github.io/LiSZ/#/records">成绩页</a>
+              <button type="button" class="action-copy" data-url="https://cubefolio.github.io/LiSZ/" data-label="复制链接">复制链接</button>
+            </div>
+          </li>
+          <li class="roster-row" data-search="李潇然 lixr xiaoran li 2025lixi04 10643 7908 南昌 重庆 北京 广州 合肥 景德镇 无锡 武汉">
+            <div class="cell-identity">
+              <a class="athlete-link" href="https://cubefolio.github.io/LiXR/">
+                <span>李潇然</span>
+                <span class="athlete-slug">LiXR</span>
+              </a>
+              <div class="athlete-sub"><code>2025LIXI04</code><span>常赛地 南昌</span></div>
+            </div>
+            <div class="cell-metric cell-pb">
+              <span class="metric-main">三阶 8.54s</span>
+              <span class="metric-sub">平均 9.97s</span>
+            </div>
+            <div class="cell-metric cell-counts">
+              <span class="metric-main">16 场 / 86 轮</span>
+              <span class="medal-badge">奖牌 2 枚</span>
+            </div>
+            <div class="cell-platforms">
+              <div class="platform-list"><span class="platform-tag">WCA</span><span class="platform-tag">CCS</span><span class="platform-tag">CCA</span><span class="platform-tag">One</span></div>
+            </div>
+            <div class="cell-actions">
+              <a class="action-link" href="https://cubefolio.github.io/LiXR/#/records">成绩页</a>
+              <button type="button" class="action-copy" data-url="https://cubefolio.github.io/LiXR/" data-label="复制链接">复制链接</button>
+            </div>
+          </li>
+          <li class="roster-row" data-search="刘洛辰 liulc liulc 2023liul05 27660 7874 南昌 线上赛 赣州 广州 合肥 景德镇 无锡 武汉 西安 湛江">
+            <div class="cell-identity">
+              <a class="athlete-link" href="https://cubefolio.github.io/LiuLC/">
+                <span>刘洛辰</span>
+                <span class="athlete-slug">LiuLC</span>
+              </a>
+              <div class="athlete-sub"><code>2023LIUL05</code><span>常赛地 南昌</span></div>
+            </div>
+            <div class="cell-metric cell-pb">
+              <span class="metric-main">三阶 7.52s</span>
+              <span class="metric-sub">平均 8.31s</span>
+            </div>
+            <div class="cell-metric cell-counts">
+              <span class="metric-main">23 场 / 85 轮</span>
+              <span class="medal-badge">奖牌 6 枚</span>
+            </div>
+            <div class="cell-platforms">
+              <div class="platform-list"><span class="platform-tag">WCA</span><span class="platform-tag">CCS</span><span class="platform-tag">CCA</span><span class="platform-tag">One</span></div>
+            </div>
+            <div class="cell-actions">
+              <a class="action-link" href="https://cubefolio.github.io/LiuLC/#/records">成绩页</a>
+              <button type="button" class="action-copy" data-url="https://cubefolio.github.io/LiuLC/" data-label="复制链接">复制链接</button>
+            </div>
+          </li>
+          <li class="roster-row" data-search="罗启原 luoqy luoqy 2025luoq02 7898 南昌 武汉 线上赛">
+            <div class="cell-identity">
+              <a class="athlete-link" href="https://cubefolio.github.io/LuoQY/">
+                <span>罗启原</span>
+                <span class="athlete-slug">LuoQY</span>
+              </a>
+              <div class="athlete-sub"><code>2025LUOQ02</code><span>常赛地 南昌</span></div>
+            </div>
+            <div class="cell-metric cell-pb">
+              <span class="metric-main">三阶 7.06s</span>
+              <span class="metric-sub">平均 8.81s</span>
+            </div>
+            <div class="cell-metric cell-counts">
+              <span class="metric-main">11 场 / 30 轮</span>
+              <span class="metric-sub">最近参赛 2026-11-29</span>
+            </div>
+            <div class="cell-platforms">
+              <div class="platform-list"><span class="platform-tag">WCA</span><span class="platform-tag">One</span></div>
+            </div>
+            <div class="cell-actions">
+              <a class="action-link" href="https://cubefolio.github.io/LuoQY/#/records">成绩页</a>
+              <button type="button" class="action-copy" data-url="https://cubefolio.github.io/LuoQY/" data-label="复制链接">复制链接</button>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="letter-group" id="group-W" data-letter="W" aria-labelledby="heading-W">
+        <header class="group-header">
+          <h2 class="group-letter" id="heading-W">W</h2>
+          <span class="group-count">2 人</span>
+        </header>
+        <ul class="roster-list">
+          <li class="roster-row" data-search="魏微明 weiwm weiming wei 2025weiw01 11346 7907 南昌 线上赛 重庆 赣州 合肥 济南 景德镇 武汉 长沙">
+            <div class="cell-identity">
+              <a class="athlete-link" href="https://cubefolio.github.io/WeiWM/">
+                <span>魏微明</span>
+                <span class="athlete-slug">WeiWM</span>
+              </a>
+              <div class="athlete-sub"><code>2025WEIW01</code><span>常赛地 南昌</span></div>
+            </div>
+            <div class="cell-metric cell-pb">
+              <span class="metric-main">三阶 9.76s</span>
+              <span class="metric-sub">平均 12.74s</span>
+            </div>
+            <div class="cell-metric cell-counts">
+              <span class="metric-main">21 场 / 49 轮</span>
+              <span class="medal-badge">奖牌 2 枚</span>
+            </div>
+            <div class="cell-platforms">
+              <div class="platform-list"><span class="platform-tag">WCA</span><span class="platform-tag">CCS</span><span class="platform-tag">CCA</span><span class="platform-tag">One</span></div>
+            </div>
+            <div class="cell-actions">
+              <a class="action-link" href="https://cubefolio.github.io/WeiWM/#/records">成绩页</a>
+              <button type="button" class="action-copy" data-url="https://cubefolio.github.io/WeiWM/" data-label="复制链接">复制链接</button>
+            </div>
+          </li>
+          <li class="roster-row" data-search="魏微深 weiws weishen wei 2025weiw02 11347 7909 南昌 线上赛 重庆 北京 赣州 合肥 济南 景德镇 武汉 长沙">
+            <div class="cell-identity">
+              <a class="athlete-link" href="https://cubefolio.github.io/WeiWS/">
+                <span>魏微深</span>
+                <span class="athlete-slug">WeiWS</span>
+              </a>
+              <div class="athlete-sub"><code>2025WEIW02</code><span>常赛地 南昌</span></div>
+            </div>
+            <div class="cell-metric cell-pb">
+              <span class="metric-main">三阶 5.20s</span>
+              <span class="metric-sub">平均 7.10s</span>
+            </div>
+            <div class="cell-metric cell-counts">
+              <span class="metric-main">27 场 / 102 轮</span>
+              <span class="medal-badge">奖牌 9 枚</span>
+            </div>
+            <div class="cell-platforms">
+              <div class="platform-list"><span class="platform-tag">WCA</span><span class="platform-tag">CCS</span><span class="platform-tag">CCA</span><span class="platform-tag">One</span></div>
+            </div>
+            <div class="cell-actions">
+              <a class="action-link" href="https://cubefolio.github.io/WeiWS/#/records">成绩页</a>
+              <button type="button" class="action-copy" data-url="https://cubefolio.github.io/WeiWS/" data-label="复制链接">复制链接</button>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="letter-group" id="group-X" data-letter="X" aria-labelledby="heading-X">
+        <header class="group-header">
+          <h2 class="group-letter" id="heading-X">X</h2>
+          <span class="group-count">1 人</span>
+        </header>
+        <ul class="roster-list">
+          <li class="roster-row" data-search="夏榛 xiaz xiaz 2025xiaz02 12939 7886 南昌 线上赛 武汉 重庆 景德镇 无锡">
+            <div class="cell-identity">
+              <a class="athlete-link" href="https://cubefolio.github.io/XiaZ/">
+                <span>夏榛</span>
+                <span class="athlete-slug">XiaZ</span>
+              </a>
+              <div class="athlete-sub"><code>2025XIAZ02</code><span>常赛地 南昌</span></div>
+            </div>
+            <div class="cell-metric cell-pb">
+              <span class="metric-main">三阶 7.76s</span>
+              <span class="metric-sub">平均 9.09s</span>
+            </div>
+            <div class="cell-metric cell-counts">
+              <span class="metric-main">19 场 / 74 轮</span>
+              <span class="medal-badge">奖牌 3 枚</span>
+            </div>
+            <div class="cell-platforms">
+              <div class="platform-list"><span class="platform-tag">WCA</span><span class="platform-tag">CCS</span><span class="platform-tag">CCA</span><span class="platform-tag">One</span></div>
+            </div>
+            <div class="cell-actions">
+              <a class="action-link" href="https://cubefolio.github.io/XiaZ/#/records">成绩页</a>
+              <button type="button" class="action-copy" data-url="https://cubefolio.github.io/XiaZ/" data-label="复制链接">复制链接</button>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+        <section id="empty-state" class="empty-state" hidden>
+          <h2 class="empty-title">没有匹配的选手</h2>
+          <p id="empty-query-text" class="empty-desc">请调整搜索关键词或切换回全部首字母。</p>
+          <button type="button" id="empty-reset" class="reset-btn">显示全部选手</button>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>CubeFolio 管理员选手名录</span>
+        <span>最近同步于 2026-12-16</span>
+      </footer>
+    </div>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>

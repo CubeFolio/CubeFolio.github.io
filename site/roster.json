@@ -1,0 +1,547 @@
+{
+  "updatedAt": "2026-12-15T17:31:56.355Z",
+  "count": 13,
+  "athletes": [
+    {
+      "slug": "ChenMK",
+      "name": "陈茂可",
+      "englishName": "ChenMK",
+      "initial": "C",
+      "homeUrl": "https://cubefolio.github.io/ChenMK/",
+      "recordsUrl": "https://cubefolio.github.io/ChenMK/#/records",
+      "wcaId": "2025CHEM07",
+      "ccsId": "8700000000000003605",
+      "ccaId": "33597",
+      "oneId": "13341",
+      "platforms": [
+        "WCA",
+        "CCS",
+        "CCA",
+        "One"
+      ],
+      "compCount": 10,
+      "roundCount": 26,
+      "systemCount": 6,
+      "cityCount": 2,
+      "primaryCity": "南昌",
+      "cities": [
+        "南昌",
+        "线上赛"
+      ],
+      "pb333Single": "8.81s",
+      "pb333Avg": "10.15s",
+      "medals": {
+        "total": 0,
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "latestDate": "2026-11-29",
+      "checkedAt": "2026-12-15T17:20:27.509Z"
+    },
+    {
+      "slug": "ChenYJ",
+      "name": "陈奕锦",
+      "englishName": "ChenYJ",
+      "initial": "C",
+      "homeUrl": "https://cubefolio.github.io/ChenYJ/",
+      "recordsUrl": "https://cubefolio.github.io/ChenYJ/#/records",
+      "wcaId": "2025CHEY24",
+      "ccsId": "8700000000000002383",
+      "ccaId": "12996",
+      "oneId": "22029",
+      "platforms": [
+        "WCA",
+        "CCS",
+        "CCA",
+        "One"
+      ],
+      "compCount": 21,
+      "roundCount": 73,
+      "systemCount": 6,
+      "cityCount": 7,
+      "primaryCity": "南昌",
+      "cities": [
+        "线上赛",
+        "南昌",
+        "重庆",
+        "景德镇",
+        "丽水",
+        "南平",
+        "苏州"
+      ],
+      "pb333Single": "8.17s",
+      "pb333Avg": "9.21s",
+      "medals": {
+        "total": 12,
+        "gold": 5,
+        "silver": 4,
+        "bronze": 3
+      },
+      "latestDate": "2026-12-13",
+      "checkedAt": "2026-12-15T07:37:08.108Z"
+    },
+    {
+      "slug": "GuYB",
+      "name": "古韵博",
+      "englishName": "GuYB",
+      "initial": "G",
+      "homeUrl": "https://cubefolio.github.io/GuYB/",
+      "recordsUrl": "https://cubefolio.github.io/GuYB/#/records",
+      "wcaId": "2023GUYU03",
+      "ccsId": "8700000000000003331",
+      "ccaId": "32302",
+      "oneId": "7916",
+      "platforms": [
+        "WCA",
+        "CCS",
+        "CCA",
+        "One"
+      ],
+      "compCount": 14,
+      "roundCount": 67,
+      "systemCount": 6,
+      "cityCount": 3,
+      "primaryCity": "南昌",
+      "cities": [
+        "南昌",
+        "武汉",
+        "长沙"
+      ],
+      "pb333Single": "5.85s",
+      "pb333Avg": "8.27s",
+      "medals": {
+        "total": 3,
+        "gold": 1,
+        "silver": 1,
+        "bronze": 1
+      },
+      "latestDate": "2026-11-29",
+      "checkedAt": "2026-12-15T17:16:17.739Z"
+    },
+    {
+      "slug": "GuiZH",
+      "name": "桂子航",
+      "englishName": "Zihang Gui",
+      "initial": "G",
+      "homeUrl": "https://cubefolio.github.io/GuiZH/",
+      "recordsUrl": "https://cubefolio.github.io/GuiZH/#/records",
+      "wcaId": "2025GUIZ01",
+      "ccsId": "8700000000000004425",
+      "ccaId": "10644",
+      "oneId": "13065",
+      "platforms": [
+        "WCA",
+        "CCS",
+        "CCA",
+        "One"
+      ],
+      "compCount": 12,
+      "roundCount": 56,
+      "systemCount": 6,
+      "cityCount": 6,
+      "primaryCity": "南昌",
+      "cities": [
+        "南昌",
+        "重庆",
+        "广州",
+        "合肥",
+        "景德镇",
+        "无锡"
+      ],
+      "pb333Single": "8.26s",
+      "pb333Avg": "9.06s",
+      "medals": {
+        "total": 2,
+        "gold": 0,
+        "silver": 1,
+        "bronze": 1
+      },
+      "latestDate": "2026-12-13",
+      "checkedAt": "2026-12-14T13:58:00.215Z"
+    },
+    {
+      "slug": "HuHZ",
+      "name": "胡宏泽",
+      "englishName": "HuHZ",
+      "initial": "H",
+      "homeUrl": "https://cubefolio.github.io/HuHZ/",
+      "recordsUrl": "https://cubefolio.github.io/HuHZ/#/records",
+      "wcaId": "2021HUHO01",
+      "ccsId": "8700000000000003633",
+      "ccaId": "20107",
+      "oneId": "7889",
+      "platforms": [
+        "WCA",
+        "CCS",
+        "CCA",
+        "One"
+      ],
+      "compCount": 51,
+      "roundCount": 146,
+      "systemCount": 7,
+      "cityCount": 7,
+      "primaryCity": "南昌",
+      "cities": [
+        "线上赛",
+        "南昌",
+        "北京",
+        "赣州",
+        "芜湖",
+        "武汉",
+        "长沙"
+      ],
+      "pb333Single": "6.36s",
+      "pb333Avg": "7.43s",
+      "medals": {
+        "total": 11,
+        "gold": 1,
+        "silver": 4,
+        "bronze": 6
+      },
+      "latestDate": "2026-11-29",
+      "checkedAt": "2026-12-15T17:17:15.168Z"
+    },
+    {
+      "slug": "JiangY",
+      "name": "姜一辰",
+      "englishName": "JiangY",
+      "initial": "J",
+      "homeUrl": "https://cubefolio.github.io/JiangY/",
+      "recordsUrl": "https://cubefolio.github.io/JiangY/#/records",
+      "wcaId": "2019JIAN57",
+      "ccsId": "8700000000000004229",
+      "ccaId": "17101",
+      "oneId": "8078",
+      "platforms": [
+        "WCA",
+        "CCS",
+        "CCA",
+        "One"
+      ],
+      "compCount": 42,
+      "roundCount": 256,
+      "systemCount": 7,
+      "cityCount": 14,
+      "primaryCity": "南昌",
+      "cities": [
+        "南昌",
+        "线上赛",
+        "广州",
+        "北京",
+        "合肥",
+        "武汉",
+        "杭州",
+        "西安",
+        "韩国·仁川",
+        "惠州",
+        "深圳",
+        "无锡",
+        "新加坡",
+        "长沙"
+      ],
+      "pb333Single": "4.59s",
+      "pb333Avg": "6.31s",
+      "medals": {
+        "total": 23,
+        "gold": 12,
+        "silver": 7,
+        "bronze": 4
+      },
+      "latestDate": "2026-11-29",
+      "checkedAt": "2026-12-14T13:57:20.460Z"
+    },
+    {
+      "slug": "LiSZ",
+      "name": "李书政",
+      "englishName": "LiSZ",
+      "initial": "L",
+      "homeUrl": "https://cubefolio.github.io/LiSZ/",
+      "recordsUrl": "https://cubefolio.github.io/LiSZ/#/records",
+      "wcaId": "2025LISH06",
+      "ccsId": "8700000000000003223",
+      "ccaId": "22220",
+      "oneId": "7925",
+      "platforms": [
+        "WCA",
+        "CCS",
+        "CCA",
+        "One"
+      ],
+      "compCount": 88,
+      "roundCount": 200,
+      "systemCount": 7,
+      "cityCount": 3,
+      "primaryCity": "南昌",
+      "cities": [
+        "线上赛",
+        "南昌",
+        "武汉"
+      ],
+      "pb333Single": "6.97s",
+      "pb333Avg": "8.37s",
+      "medals": {
+        "total": 8,
+        "gold": 4,
+        "silver": 3,
+        "bronze": 1
+      },
+      "latestDate": "2026-11-29",
+      "checkedAt": "2026-12-15T17:07:39.465Z"
+    },
+    {
+      "slug": "LiXR",
+      "name": "李潇然",
+      "englishName": "Xiaoran Li",
+      "initial": "L",
+      "homeUrl": "https://cubefolio.github.io/LiXR/",
+      "recordsUrl": "https://cubefolio.github.io/LiXR/#/records",
+      "wcaId": "2025LIXI04",
+      "ccsId": "8700000000000003413",
+      "ccaId": "10643",
+      "oneId": "7908",
+      "platforms": [
+        "WCA",
+        "CCS",
+        "CCA",
+        "One"
+      ],
+      "compCount": 16,
+      "roundCount": 86,
+      "systemCount": 6,
+      "cityCount": 8,
+      "primaryCity": "南昌",
+      "cities": [
+        "南昌",
+        "重庆",
+        "北京",
+        "广州",
+        "合肥",
+        "景德镇",
+        "无锡",
+        "武汉"
+      ],
+      "pb333Single": "8.54s",
+      "pb333Avg": "9.97s",
+      "medals": {
+        "total": 2,
+        "gold": 1,
+        "silver": 0,
+        "bronze": 1
+      },
+      "latestDate": "2026-12-13",
+      "checkedAt": "2026-12-14T13:58:16.944Z"
+    },
+    {
+      "slug": "LiuLC",
+      "name": "刘洛辰",
+      "englishName": "LiuLC",
+      "initial": "L",
+      "homeUrl": "https://cubefolio.github.io/LiuLC/",
+      "recordsUrl": "https://cubefolio.github.io/LiuLC/#/records",
+      "wcaId": "2023LIUL05",
+      "ccsId": "8700000000000004367",
+      "ccaId": "27660",
+      "oneId": "7874",
+      "platforms": [
+        "WCA",
+        "CCS",
+        "CCA",
+        "One"
+      ],
+      "compCount": 23,
+      "roundCount": 85,
+      "systemCount": 7,
+      "cityCount": 10,
+      "primaryCity": "南昌",
+      "cities": [
+        "南昌",
+        "线上赛",
+        "赣州",
+        "广州",
+        "合肥",
+        "景德镇",
+        "无锡",
+        "武汉",
+        "西安",
+        "湛江"
+      ],
+      "pb333Single": "7.52s",
+      "pb333Avg": "8.31s",
+      "medals": {
+        "total": 6,
+        "gold": 2,
+        "silver": 3,
+        "bronze": 1
+      },
+      "latestDate": "2026-12-13",
+      "checkedAt": "2026-12-15T17:24:51.318Z"
+    },
+    {
+      "slug": "LuoQY",
+      "name": "罗启原",
+      "englishName": "LuoQY",
+      "initial": "L",
+      "homeUrl": "https://cubefolio.github.io/LuoQY/",
+      "recordsUrl": "https://cubefolio.github.io/LuoQY/#/records",
+      "wcaId": "2025LUOQ02",
+      "ccsId": null,
+      "ccaId": null,
+      "oneId": "7898",
+      "platforms": [
+        "WCA",
+        "One"
+      ],
+      "compCount": 11,
+      "roundCount": 30,
+      "systemCount": 5,
+      "cityCount": 3,
+      "primaryCity": "南昌",
+      "cities": [
+        "南昌",
+        "武汉",
+        "线上赛"
+      ],
+      "pb333Single": "7.06s",
+      "pb333Avg": "8.81s",
+      "medals": {
+        "total": 0,
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "latestDate": "2026-11-29",
+      "checkedAt": "2026-12-15T17:23:22.269Z"
+    },
+    {
+      "slug": "WeiWM",
+      "name": "魏微明",
+      "englishName": "Weiming Wei",
+      "initial": "W",
+      "homeUrl": "https://cubefolio.github.io/WeiWM/",
+      "recordsUrl": "https://cubefolio.github.io/WeiWM/#/records",
+      "wcaId": "2025WEIW01",
+      "ccsId": "8700000000000005568",
+      "ccaId": "11346",
+      "oneId": "7907",
+      "platforms": [
+        "WCA",
+        "CCS",
+        "CCA",
+        "One"
+      ],
+      "compCount": 21,
+      "roundCount": 49,
+      "systemCount": 7,
+      "cityCount": 9,
+      "primaryCity": "南昌",
+      "cities": [
+        "南昌",
+        "线上赛",
+        "重庆",
+        "赣州",
+        "合肥",
+        "济南",
+        "景德镇",
+        "武汉",
+        "长沙"
+      ],
+      "pb333Single": "9.76s",
+      "pb333Avg": "12.74s",
+      "medals": {
+        "total": 2,
+        "gold": 0,
+        "silver": 0,
+        "bronze": 2
+      },
+      "latestDate": "2026-12-13",
+      "checkedAt": "2026-12-14T13:57:42.057Z"
+    },
+    {
+      "slug": "WeiWS",
+      "name": "魏微深",
+      "englishName": "Weishen Wei",
+      "initial": "W",
+      "homeUrl": "https://cubefolio.github.io/WeiWS/",
+      "recordsUrl": "https://cubefolio.github.io/WeiWS/#/records",
+      "wcaId": "2025WEIW02",
+      "ccsId": "8700000000000003348",
+      "ccaId": "11347",
+      "oneId": "7909",
+      "platforms": [
+        "WCA",
+        "CCS",
+        "CCA",
+        "One"
+      ],
+      "compCount": 27,
+      "roundCount": 102,
+      "systemCount": 7,
+      "cityCount": 10,
+      "primaryCity": "南昌",
+      "cities": [
+        "南昌",
+        "线上赛",
+        "重庆",
+        "北京",
+        "赣州",
+        "合肥",
+        "济南",
+        "景德镇",
+        "武汉",
+        "长沙"
+      ],
+      "pb333Single": "5.20s",
+      "pb333Avg": "7.10s",
+      "medals": {
+        "total": 9,
+        "gold": 2,
+        "silver": 5,
+        "bronze": 2
+      },
+      "latestDate": "2026-12-13",
+      "checkedAt": "2026-12-14T13:57:28.502Z"
+    },
+    {
+      "slug": "XiaZ",
+      "name": "夏榛",
+      "englishName": "XiaZ",
+      "initial": "X",
+      "homeUrl": "https://cubefolio.github.io/XiaZ/",
+      "recordsUrl": "https://cubefolio.github.io/XiaZ/#/records",
+      "wcaId": "2025XIAZ02",
+      "ccsId": "8700000000000004331",
+      "ccaId": "12939",
+      "oneId": "7886",
+      "platforms": [
+        "WCA",
+        "CCS",
+        "CCA",
+        "One"
+      ],
+      "compCount": 19,
+      "roundCount": 74,
+      "systemCount": 7,
+      "cityCount": 6,
+      "primaryCity": "南昌",
+      "cities": [
+        "南昌",
+        "线上赛",
+        "武汉",
+        "重庆",
+        "景德镇",
+        "无锡"
+      ],
+      "pb333Single": "7.76s",
+      "pb333Avg": "9.09s",
+      "medals": {
+        "total": 3,
+        "gold": 2,
+        "silver": 0,
+        "bronze": 1
+      },
+      "latestDate": "2026-12-13",
+      "checkedAt": "2026-12-15T16:56:14.220Z"
+    }
+  ]
+}
